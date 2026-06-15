@@ -83,7 +83,8 @@ const registrationFormTemplate = `
 
     <select id="player-branch">
       <option value="">اختر الفرع *</option>
-      <option value="وابور المياة">وابور المياة</option> 
+      <option value="مدينه نصر">مدينه نصر</option> 
+      <option value="المعادى">المعادى</option> 
     </select>
 
     <!-- نظام إدخال الهاتف الدولي المدمج -->
